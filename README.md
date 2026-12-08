@@ -8,7 +8,7 @@ Here's some of what we use internally and have opened up:
 - [make-no-mistakes](https://github.com/2xgrowthagency/make-no-mistakes) is our verification workflow: builder checks, independent QA and live end-to-end evidence.
 - [workboard-qa-agent](https://github.com/jtcchan/workboard-qa-agent) is a Codex plugin for independent, evidence-first QA.
 - [codex-cloud](https://github.com/jtcchan/codex-cloud) is a Codex plugin for setting up and verifying repos in Codex Cloud.
-- [QML](https://github.com/2xgrowthagency/QML) is a quick command-line search over meeting notes. Coming soon.
+- [MCL](https://github.com/2xgrowthagency/mcl) is a quick command-line search over meeting notes. Coming soon.
 - [secondbrain.md](https://github.com/2xgrowthagency/secondbrain.md) is a markdown second-brain template for you and your agents. Coming soon.
 
 [X](https://x.com/jtcchan) · [LinkedIn](https://www.linkedin.com/in/jtcchan/) · [2x.agency](https://2x.agency)
